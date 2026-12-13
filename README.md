@@ -2,6 +2,8 @@
 
 Enhanced Inventory replaces the original inventory grid in Shadows of Doubt with a scrollable, list-based inventory while preserving the game's visual identity and native inventory interactions.
 
+![Enhanced Inventory Screenshot](https://github.com/Apothekarii/EnhancedInventory/blob/main/SODEI111220262.png)
+
 ## Features
 
 - Scrollable inventory with item names, (native) icons.
@@ -11,6 +13,8 @@ Enhanced Inventory replaces the original inventory grid in Shadows of Doubt with
 - Right-click context menu for dropping, placing, scanning and inspecting items.
 - Integrated curreny and lockpick/hairpin counters.
 - Native interface (vanilla friendly) graphics and audio feedback.
+
+![Enhanced Inventory GIF-Showcase](https://raw.githubusercontent.com/Apothekarii/EnhancedInventory/main/SOD%20Enhanced%20Inventory%200.1.0%20showcasereadme.gif)
 
 ## Carrying Capacity
 
